@@ -15,6 +15,8 @@ import gradio as gr
 try:
     import pillow_avif
     import pillow_heif
+import utils.transport
+import utils.session
 except ImportError:
     print("⚠️ Install 'pillow-avif-plugin' and 'pillow-heif' for full format support.")
 
